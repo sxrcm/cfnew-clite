@@ -9,9 +9,9 @@ permissions:
   contents: write
 
 env:
-  UPSTREAM_REPOSITORY: xinnan-tech/xiaozhi-esp32-server
-  UPSTREAM_BRANCH: main
-  TARGET_BRANCH: main
+  UPSTREAM_REPOSITORY: byJoey/cfnew
+  UPSTREAM_BRANCH: core-only
+  TARGET_BRANCH: core-only
 
 jobs:
   sync:
